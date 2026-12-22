@@ -62,7 +62,30 @@ export default talles;
 
 ---
 
-### ⭐ Projeto em destaque
+### ⭐ Projetos em destaque
+
+<table>
+<tr>
+<td width="42%">
+  <a href="https://site-one-tech.vercel.app/"><img src="https://raw.githubusercontent.com/talles1x/Site-One-Tech/main/assets/readme/capa.jpg" alt="Site da One Tech Films" width="100%"></a>
+</td>
+<td>
+
+#### [🎬 One Tech Films · site da produtora](https://github.com/talles1x/Site-One-Tech)
+
+Design e desenvolvimento do novo site de uma produtora audiovisual, com a imagem em primeiro lugar e a página contando a história conforme a pessoa rola. **Em desenvolvimento e já no ar.**
+
+- 🔥 Abertura com **shader em WebGL** que queima a tela e revela o site
+- 🎞️ Mural, showreel 3×3 e títulos em fatias guiados pelo **scroll**, a 60 fps
+- ⚡ **Zero dependências**: ≈39 KB de HTML, CSS e JS, com `prefers-reduced-motion`
+
+[**Ver no ar →**](https://site-one-tech.vercel.app/)
+
+![HTML](https://img.shields.io/badge/-HTML-0C0A12?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/-CSS-0C0A12?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/-JavaScript-0C0A12?style=flat-square&logo=javascript&logoColor=F7DF1E) ![WebGL](https://img.shields.io/badge/-WebGL-0C0A12?style=flat-square&logo=webgl&logoColor=E10600) ![Vercel](https://img.shields.io/badge/-Vercel-0C0A12?style=flat-square&logo=vercel&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
