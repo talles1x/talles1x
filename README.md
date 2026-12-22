@@ -89,6 +89,9 @@ Design e desenvolvimento do novo site de uma produtora audiovisual, com a imagem
 
 <table>
 <tr>
+<td width="42%">
+  <a href="https://github.com/talles1x/Chatbot-Telecom"><img src="https://raw.githubusercontent.com/talles1x/Chatbot-Telecom/main/assets/readme/capa.jpg" alt="Painel de atendimento do Chatbot Telecom" width="100%"></a>
+</td>
 <td>
 
 #### [🤖 Chatbot Telecom](https://github.com/talles1x/Chatbot-Telecom)
